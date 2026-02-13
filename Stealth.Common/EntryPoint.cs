@@ -10,7 +10,7 @@ namespace Stealth.Common
 {
     public static class EntryPoint
     {
-        public static Random gRandom = new Random();
+        public static Random gRandom = new Random(); //
 
         public static void Main()
         {
